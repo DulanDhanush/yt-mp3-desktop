@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Flet / Frontend
+frontend/.flet/
+
+# Docker
+.dockerignore
+
+# Project-specific: The folder where your downloaded MP3s go. These are local files and not part of the source code.
+downloads/
+
+# VS Code
+.vscode/
+
+# IDE
+.idea/
